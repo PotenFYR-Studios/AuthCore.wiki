@@ -132,7 +132,7 @@ Supports both LuckPerms nodes and vanilla op levels.
 - `/authcore set-password <player> <new>`
 - `/authcore whois <username>`
 - `/authcore set-mode offline/online <player>`
-- `/authcore set-spawn <dim> <x> <y> <z>`
+- `/authcore set-spawn <dimension-key> <x-cord> <y-cord> <z-cord>`
 
 All admin commands require op level 3 or the corresponding LuckPerms node.
 
