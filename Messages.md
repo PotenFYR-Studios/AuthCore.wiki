@@ -1,12 +1,14 @@
-# 🛡️ AuthCore Wiki - Configuration Guide
+# 🛡️ AuthCore Wiki - Messages Guide
 
-Welcome to the official documentation for **AuthCore**, the premier Fabric server-side authentication mod for Minecraft **1.21.1**. Because let's be honest: trust is good, but a solid password and a custom red action-bar message are better. 🔒✨
+Welcome to the official documentation for **AuthCore Messages**. 
+
+Because let's be honest: trust is good, but a solid password and a custom red action-bar message are better. 🔒✨
 
 ---
 
-## 📂 Configuration Location
+## 📂 Configuration of Messages Location
 The main configuration file is located at:
-`config/authcore/settings.conf`
+`config/authcore/messages.conf`
 
 This file uses the **HOCON** format. If you break the syntax, the mod might cry. Use a good editor like VS Code or Notepad++.
 
