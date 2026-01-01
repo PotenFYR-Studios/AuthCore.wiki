@@ -4,7 +4,7 @@ Welcome to the **AuthCore** configuration bible! This file controls the brains, 
 
 Whether you want a casual SMP where friends can join easily, or a digital fortress that requires a retinal scan (metaphorically speaking), this is where you make it happen.
 
-> **⚠️ Note:** This configuration file usually generates as `authcore.conf` or similar in your config folder. Always restart your server after making changes!
+> **⚠️ Note:** This configuration file usually generates as `config/authcore/settings.conf` or similar in your config folder. Always restart your server OR (/authcore reload) after making changes!
 
 ---
 
