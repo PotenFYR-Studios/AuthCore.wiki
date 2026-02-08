@@ -69,8 +69,8 @@ Found under `session.authentication`.
     * **Scenario:** Keep `false` to stop bot attacks from cheap proxies.
 * **`offline-mode-by-default`**
     * **Short Name:** Guilty Until Proven Innocent
-    * **Description:** Treats unknown usernames as cracked players requiring login.
-    * **Default:** `true`
+    * **Description:** Treats unknown usernames as offline-mode players requiring login.
+    * **Default:** `false`
 * **`register-password-confirmation`**
     * **Short Name:** The Double Typo Check
     * **Description:** Forces users to type password twice during register.
@@ -81,7 +81,7 @@ Found under `session.authentication`.
     * **Default:** `true`
 * **`allow-cracked-premium-names`**
     * **Short Name:** Identity Theft
-    * **Description:** Allows cracked launchers to use the names of paid accounts.
+    * **Description:** Allows offline-mode launchers to use the names of paid accounts.
     * **Default:** `false`
     * **Recommendation:** **FALSE.** Prevents people from stealing admin usernames.
 * **`block-duplicate-register`** / **`block-duplicate-session`**
